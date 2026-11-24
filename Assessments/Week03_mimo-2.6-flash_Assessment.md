@@ -1,0 +1,21 @@
+# Assessment by mimo-2.6-flash
+
+# Week 03 Prompting
+- Awarded: 5b out of 5b
+- Commentary: The submission is complete, internally consistent, and well beyond the bare requirements: three sourced prompting frameworks, per-framework prediction and metadata files with measured inference times, an argued and implemented new multiset metric, and a code-backed statistical significance analysis (McNemar, exact binomial, Wilcoxon, paired t, Cohen's d). I cross-checked the reported statistics against the JSON outputs and the actual prediction CSVs (e.g., CO-STAR/ICIO both filter city on LOCATION while Few-Shot filters on RESTAURANT.CITY_NAME, exactly matching the stated root cause of the 6 extra Few-Shot failures; the contingency table, means, and effect size are arithmetically consistent), which supports authenticity. Remaining weaknesses are noted per task (derived rather than logged per-query latencies, few-shot exemplars reused from benchmark questions, and no significance test for latency).
+
+## Task 1
+- Awarded: 1b   (max 1b)
+- Commentary: Three distinct frameworks (CO-STAR, ICIO, Few-Shot) are chosen from frompting.com with URLs, explicitly excluding ROSES and zero-shot as required. `prompts.json` provides ready-to-use templates with component mappings, and the report gives a clear rationale and explicit expectations/hypotheses for each prompt tied to Task 2's schema and distractor queries. Minor caveat: the Few-Shot exemplars are verbatim benchmark questions (dataset lines 7, 12, 13, 22), i.e., some test-set leakage into the prompt, though this did not inflate that framework's results.
+
+## Task 2
+- Awarded: 1b   (max 1b)
+- Commentary: Full deliverables are present: three 155-query prediction CSVs, per-framework metadata JSONs identifying model (`Gemini 3.8 Flash (High)`) and prompt with start/end timestamps and inference times, the reusable evaluation scripts, and a brief comparison report containing tables plus Mermaid and ASCII visualizations. Fresh isolated sessions per prompt were respected (parallel subagents), and inference times were measured at run level (16.9% speedup claim for ICIO checks out arithmetically). Caveats: claimed "per-query inference times" are only derived as total/155 (not logged per query), and the very high accuracy is partly driven by prompts that encode the evaluator's required projection/join contract.
+
+## Task 3
+- Awarded: 1b   (max 1b)
+- Commentary: The Multiset Fractional Retrieval Metric (multiset Jaccard, precision, recall, F1) is clearly formulated with edge-case handling, defended as eliminating the binary "cliff effect," and explicitly argued as complementing rather than replacing the original metric (two-tier framework). `evaluate_multiset_metric.py` reuses the Task 2 database loader, executes all predictions, and exports `multiset_metrics_summary.json`; the report compares all three prompts and gives a sensible diagnostic reinterpretation (Few-Shot's failures are almost all near-misses). The metric itself is a fairly standard overlap/IR construction rather than a deeply novel invention, but originality is rewarded rather than required and everything else is fully addressed.
+
+## Task 4
+- Awarded: 2b   (max 2b)
+- Commentary: The report synthesizes Tasks 2 and 3 in one table, provides Mermaid and ASCII graphs, and performs genuine paired significance testing with a reproducible script: correct McNemar continuity correction (χ²≈4.17), exact binomial p=0.03125, Wilcoxon exact p=0.03125, paired t≈1.52 (normal approximation disclosed in code), and Cohen's d≈0.122, with honest verdicts at α=0.05 vs 0.01 and emphasis on the tiny effect size. The tri-factor analysis covers prompts, model, and coding agent with mechanism-level explanations, and the error-distribution pie chart matches the contingency data (148/6/1). Gaps keeping it from being flawless in substance but not in requirements: latency differences are not significance-tested (only single aggregate runs, with no acknowledgement of timing uncertainty or multiple-comparison considerations), and the t-test/McNemar disagreement is presented more than fully reconciled.
