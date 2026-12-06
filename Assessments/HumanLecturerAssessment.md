@@ -45,3 +45,19 @@
 | OS7. Consistency across requirements - consistent language and vocabulary, no semantically contradictive/conflicting requirements | Yes | 0.33 | |
 | OS8. Completeness - Make sure not to ignore requirements from the input documents | Yes | 0.33 | |
 | OS9. Blacklist - if an identified requirement is discarded because it is confiting, or nonsensical, it should also be recorded in separate section with explanation why it was discarded | Yes | 0.33 | |
+
+# Week 05 Designing
+- Awarded: 4.5b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 1.5b
+- Commentary: nice that you went from architecture drivers to architectures; the 'grilling' part is very cool, but the report mentions 5 challenges, but explicitly states only 4 of them; 
+
+## Task 2
+- Awarded: 1b
+- Commentary: cool that you reiterated on the ADR; you went an extra mile with state diagrams, database schema drafts, and sequence diagram; careful tho - the considered alternatives should have been explained a bit more, with advantages and disadvantages; the ADR should also explain WHY the decision was made as it was - in this case, I take the negatory WHYs of alternatives rejection
+
+## Task 3
+- Awarded: 2b
+- Commentary: the skill is very nice and specific (e.g. about the grilling questions); I appreciate the quality gates; is the phase overview for the agent or for human reading it? anyway, the human thanks you for it; cool that you observed improvements with the skill; did you also observe any quality drops or something like that?; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
