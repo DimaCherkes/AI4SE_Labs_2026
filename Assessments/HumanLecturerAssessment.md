@@ -61,3 +61,31 @@
 ## Task 3
 - Awarded: 2b
 - Commentary: the skill is very nice and specific (e.g. about the grilling questions); I appreciate the quality gates; is the phase overview for the agent or for human reading it? anyway, the human thanks you for it; cool that you observed improvements with the skill; did you also observe any quality drops or something like that?; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
+
+# Week 06 Implementation
+- Awarded: 0b out of 5b
+- Commentary: nothing submitted
+
+## Task 1
+- Awarded: 0b
+- Commentary: 
+
+## Task 2
+- Awarded: 0b
+- Commentary: 
+
+## Task 3
+- Awarded: 0b
+- Commentary:
+
+## Task 4
+- Awarded: 0b
+- Commentary: 
+
+## Task 5
+- Awarded: 0b
+- Commentary: 
+
+## Bonus 1
+- Awarded: 0b
+- Commentary:
