@@ -89,3 +89,37 @@
 ## Bonus 1
 - Awarded: 0b
 - Commentary:
+
+# Week 08 Dissecting
+- Awarded: 0b out of 5b
+- Commentary: Nothing Submitted
+
+## Task 1 - System prompt
+- Awarded: 0b
+
+## Task 2 - Slash command
+- Awarded: 0b
+
+## Task 3 - AGENTS.md
+- Awarded: 0b
+
+## Task 4 - Profile / mode
+- Awarded: 0b
+
+## Task 5 - Skill
+- Awarded: 0b
+
+## Task 6 - Subagents
+- Awarded: 0b
+
+## Task 7 - MCP tools
+- Awarded: 0b
+
+## Task 8 - Rules
+- Awarded: 0b
+
+## Task 9 - Stored configuration
+- Awarded: 0b
+
+## Task 10 - Bonus: typical LLM workflow
+- Awarded: 0b
